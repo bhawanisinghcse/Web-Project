@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 650px;
+      margin: 24px auto;
+      padding: 0 16px;
+      line-height: 1.5;
+    }
+
+    form {
+      border: 1px solid #ccc;
+      padding: 16px;
+      margin-bottom: 28px;
+    }
+
+    .field {
+      margin-bottom: 12px;
+    }
+
+    label.block {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 4px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    select {
+      width: 100%;
+      padding: 8px;
+      box-sizing: border-box;
+    }
+
+    button {
+      padding: 8px 18px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      border: 1px solid #333;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f0f0f0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+
+  <form action="#students" method="get">
+    <div class="field">
+      <label class="block" for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+    </div>
+
+    <div class="field">
+      <label class="block" for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+    </div>
+
+    <div class="field">
+      <label class="block" for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit number" required>
+    </div>
+
+    <div class="field">
+      <label class="block" for="dob">Date of Birth</label>
+      <input type="date" id="dob" name="dob" required>
+    </div>
+
+    <div class="field">
+      <span class="block"><strong>Gender</strong></span><br>
+      <input type="radio" id="male" name="gender" value="Male" required>
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="Female">
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="Other">
+      <label for="other">Other</label>
+    </div>
+
+    <div class="field">
+      <label class="block" for="course">Course</label>
+      <select id="course" name="course" required>
+        <option value="" selected disabled>Select Course</option>
+        <option value="B.Tech CSE Core">B.Tech CSE Core</option>
+        <option value="B.Tech AI & ML">B.Tech AI &amp; ML</option>
+        <option value="BCA">BCA</option>
+        <option value="MCA">MCA</option>
+      </select>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <h2 id="students">Registered Students</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Roll Number</th>
+        <th>Course</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Bhawani Singh</td>
+        <td>RU-26-01865</td>
+        <td>B.Tech CSE Core</td>
+      </tr>
+      <tr>
+        <td>Ananya Patel</td>
+        <td>RU-26-01866</td>
+        <td>B.Tech AI &amp; ML</td>
+      </tr>
+      <tr>
+        <td>Rohan Mehta</td>
+        <td>RU-26-01867</td>
+        <td>BCA</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
